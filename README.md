@@ -23,6 +23,10 @@ A bilingual (English/Spanish) app that helps families using state education savi
 - **Settings:** edit students, export receipts (CSV), full backup and restore (including photos), delete all data.
 - **Private by design:** everything is stored on the device (IndexedDB). No server, no account, no analytics.
 
+### Deadline reminders
+- **iPhone/Android app:** Settings → Deadline reminders. Local notifications at 9:00 (1 week before, the day before and on the day by default), scheduled on the phone and rescheduled automatically when deadlines change. Tapping one opens Deadlines.
+- **Web:** "Add deadlines to my calendar" downloads an `.ics` file with a reminder a week before each open deadline.
+
 ## Quick start
 ```bash
 npm install

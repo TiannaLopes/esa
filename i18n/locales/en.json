@@ -257,5 +257,26 @@
     "fl-pep": "Florida PEP",
     "fl-fes-ua": "Florida Unique Abilities (FES-UA)",
     "tx-tefa": "Texas TEFA"
+  },
+  "reminders": {
+    "title": "Deadline reminders",
+    "enable": "Remind me before deadlines",
+    "when": "When to remind me",
+    "presets": {
+      "week": "1 week before, the day before, and on the day",
+      "threeDays": "3 days before, the day before, and on the day",
+      "dayBefore": "The day before and on the day"
+    },
+    "help": "Reminders arrive at 9:00 in the morning. They are scheduled on this phone; nothing is sent anywhere.",
+    "denied": "Notifications are turned off for ESA Copilot. To get reminders, turn them on in your phone's Settings, then try again.",
+    "scheduled": "No reminders scheduled | 1 reminder scheduled | {n} reminders scheduled",
+    "off": "Reminders turned off",
+    "webNote": "Phone notifications work in the ESA Copilot app. Here, you can add your deadlines to your own calendar app and it will remind you.",
+    "calendar": "Add deadlines to my calendar",
+    "calendarHelp": "Downloads a calendar file (.ics) with every open deadline and a reminder one week before. Open it with Apple Calendar, Google Calendar or Outlook. Download it again if your deadlines change.",
+    "calendarDone": "Calendar file ready with {n} deadlines",
+    "calendarNote": "From ESA Copilot. Check the official program rules for the exact date.",
+    "dueToday": "Due today. Open ESA Copilot to check what you need.",
+    "dueIn": "Due tomorrow. | Due tomorrow. | Due in {n} days."
   }
 }

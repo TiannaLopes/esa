@@ -257,5 +257,26 @@
     "fl-pep": "PEP de Florida",
     "fl-fes-ua": "Habilidades Únicas de Florida (FES-UA)",
     "tx-tefa": "TEFA de Texas"
+  },
+  "reminders": {
+    "title": "Recordatorios de fechas límite",
+    "enable": "Recordarme antes de las fechas límite",
+    "when": "Cuándo recordarme",
+    "presets": {
+      "week": "1 semana antes, el día anterior y el mismo día",
+      "threeDays": "3 días antes, el día anterior y el mismo día",
+      "dayBefore": "El día anterior y el mismo día"
+    },
+    "help": "Los recordatorios llegan a las 9:00 de la mañana. Se programan en este teléfono; no se envía nada a ningún lugar.",
+    "denied": "Las notificaciones están desactivadas para ESA Copilot. Para recibir recordatorios, actívelas en la Configuración de su teléfono y vuelva a intentarlo.",
+    "scheduled": "No hay recordatorios programados | 1 recordatorio programado | {n} recordatorios programados",
+    "off": "Recordatorios desactivados",
+    "webNote": "Las notificaciones del teléfono funcionan en la app de ESA Copilot. Aquí puede agregar sus fechas límite a su propia app de calendario y esta le avisará.",
+    "calendar": "Agregar fechas límite a mi calendario",
+    "calendarHelp": "Descarga un archivo de calendario (.ics) con todas las fechas límite pendientes y un recordatorio una semana antes. Ábralo con Apple Calendar, Google Calendar u Outlook. Descárguelo de nuevo si cambian sus fechas.",
+    "calendarDone": "Archivo de calendario listo con {n} fechas límite",
+    "calendarNote": "De ESA Copilot. Consulte las reglas oficiales del programa para la fecha exacta.",
+    "dueToday": "Vence hoy. Abra ESA Copilot para ver lo que necesita.",
+    "dueIn": "Vence mañana. | Vence mañana. | Vence en {n} días."
   }
 }

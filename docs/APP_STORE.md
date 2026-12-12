@@ -114,3 +114,10 @@ After any code change: `npm run cap:sync` then rebuild in Xcode.
 - Reflow at 320px (400% zoom): no sideways scrolling.
 - Larger Text: in the iOS app, text follows the system Dynamic Type size.
 - Still to check by hand on a real iPhone: VoiceOver walkthrough of add receipt → submit, and the largest accessibility text size.
+
+## Deadline reminders (helps with guideline 4.2, minimum functionality)
+- Native-only features now: camera receipts, share sheet export, and local deadline notifications. Mention all three in the review notes.
+- Review notes line: "Turn on Settings → Deadline reminders to see local notifications scheduled for program deadlines. Notifications are scheduled on-device; no server or account."
+- App Privacy answers don't change: notifications are local, nothing is collected.
+- Android: targets Android 13+ notification permission (asked only when the parent turns reminders on). Exact-alarm permission is removed, so no Play Console declaration is needed.
+- Manual check before submitting: turn reminders on, set the phone date forward (or add a custom deadline for tomorrow), confirm a notification arrives at 9:00 and opens Deadlines.

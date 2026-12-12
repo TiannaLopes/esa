@@ -31,6 +31,27 @@
       </details>
     </section>
 
+    <section class="card space-y-3" aria-labelledby="s-rem">
+      <h2 id="s-rem">{{ $t('reminders.title') }}</h2>
+      <template v-if="reminders.native">
+        <label class="flex items-start gap-3">
+          <input v-model="rem.enabled" type="checkbox" class="mt-1 h-5 w-5" aria-describedby="rem-help" @change="saveReminders(true)">
+          <span class="font-semibold">{{ $t('reminders.enable') }}</span>
+        </label>
+        <div v-if="rem.enabled">
+          <label for="rem-when" class="label">{{ $t('reminders.when') }}</label>
+          <select id="rem-when" v-model="rem.preset" class="input" @change="saveReminders(false)">
+            <option v-for="p in presets" :key="p" :value="p">{{ $t(`reminders.presets.${p}`) }}</option>
+          </select>
+        </div>
+        <p id="rem-help" class="help">{{ $t('reminders.help') }}</p>
+        <p v-if="denied" role="alert" class="rounded-lg border border-amber-300 bg-amber-50 px-3 py-2 text-amber-900">{{ $t('reminders.denied') }}</p>
+      </template>
+      <p v-else class="text-sm text-slate-700">{{ $t('reminders.webNote') }}</p>
+      <button type="button" class="btn-secondary" aria-describedby="cal-help" @click="calendar">{{ $t('reminders.calendar') }}</button>
+      <p id="cal-help" class="help">{{ $t('reminders.calendarHelp') }}</p>
+    </section>
+
     <section class="card space-y-3" aria-labelledby="s-data">
       <h2 id="s-data">{{ $t('settings.data') }}</h2>
       <p class="text-sm text-slate-700">{{ $t('app.localOnly') }}</p>
@@ -57,6 +78,7 @@
 import { db } from '~/lib/db'
 import { getProgram } from '~/lib/programs'
 import type { Student } from '~/lib/types'
+import { DEFAULT_REMINDERS, REMINDER_PRESETS, type ReminderPreset, type ReminderSettings } from '~/lib/reminders'
 
 const { t } = useI18n()
 useHead({ title: () => t('settings.title') })
@@ -65,6 +87,25 @@ const { money } = useFmt()
 const { show } = useToast()
 const { exportBackup, importBackup, exportCsv } = useBackup()
 const { ask } = useConfirm()
+const reminders = useReminders()
+const presets = Object.keys(REMINDER_PRESETS) as ReminderPreset[]
+const rem = ref<ReminderSettings>({ ...DEFAULT_REMINDERS })
+const denied = ref(false)
+onMounted(async () => { rem.value = await loadReminderSettings() })
+
+async function saveReminders(askPermission: boolean) {
+  denied.value = false
+  if (rem.value.enabled && askPermission && !(await reminders.requestPermission())) {
+    rem.value.enabled = false
+    denied.value = true
+  }
+  const n = await reminders.save({ ...rem.value })
+  show(rem.value.enabled ? t('reminders.scheduled', { n }, n) : t('reminders.off'))
+}
+async function calendar() {
+  const n = await reminders.exportCalendar(7)
+  show(t('reminders.calendarDone', { n }))
+}
 const students = useLive(() => db().students.toArray(), [] as Student[])
 const hasTherapy = computed(() => students.value.some((s) => getProgram(s.programId).features?.therapyLog))
 const editing = ref<number | null>(null)

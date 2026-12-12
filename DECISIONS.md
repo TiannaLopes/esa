@@ -53,3 +53,7 @@ One codebase deploys to the domain root (native apps, Netlify), a sub-folder (Gi
 
 ## 12. Warn when storage is blocked
 Private browsing and some embedded viewers block IndexedDB. Instead of silently losing data, the layout shows an alert explaining that nothing will be saved.
+
+## 13. Reminders: local notifications on native, calendar file on web
+No push server, so no accounts, tokens or data leaving the phone. The full set of pending notifications is cancelled and rebuilt whenever deadlines or settings change (cheap, and it can never drift). Capped at 60 because iOS keeps at most 64 pending per app. Web browsers can't notify reliably while closed, so the web gets an `.ics` export instead of a half-working Notification API.
+Android: `SCHEDULE_EXACT_ALARM` is removed from the merged manifest; Google Play limits it to alarm and calendar apps and morning reminders don't need minute precision.

@@ -131,3 +131,22 @@ test('content reflows at 320px wide (WCAG 1.4.10, equal to 400% zoom)', async ({
     expect(overflow, `horizontal scroll on ${path}`).toBeLessThanOrEqual(0)
   }
 })
+
+test('web users can add their deadlines to a calendar with reminders', async ({ page }) => {
+  await onboard(page)
+  await page.goto('/settings')
+  const section = page.getByRole('region', { name: 'Deadline reminders' })
+  await expect(section).toContainText('Phone notifications work in the ESA Copilot app')
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    section.getByRole('button', { name: 'Add deadlines to my calendar' }).click(),
+  ])
+  expect(download.suggestedFilename()).toBe('esa-copilot-deadlines.ics')
+  const fs = await import('node:fs/promises')
+  const ics = await fs.readFile((await download.path())!, 'utf8')
+  expect(ics).toContain('BEGIN:VCALENDAR')
+  expect(ics).toContain('BEGIN:VALARM')
+  expect((ics.match(/BEGIN:VEVENT/g) ?? []).length).toBeGreaterThan(0)
+  await expect(page.getByRole('status')).toContainText('Calendar file ready')
+  await expectAccessible(page, 'settings with reminders')
+})

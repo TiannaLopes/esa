@@ -10,6 +10,7 @@
         <li>Nombre, grado, condado, programa y monto de beca de cada estudiante.</li>
         <li>Recibos: tienda, fecha, monto, descripción, categoría, estado y la foto o PDF que usted agregue.</li>
         <li>Fechas límite, depósitos esperados y sesiones de terapia.</li>
+        <li>Su preferencia de recordatorios. Si los activa, los recordatorios se programan en el propio teléfono; no pasan por ningún servidor.</li>
       </ul>
       <p>Nunca pedimos fechas de nacimiento, números de Seguro Social, diagnósticos ni datos bancarios.</p>
       <h2>Qué no hacemos</h2>
@@ -34,6 +35,7 @@
         <li>Each student's first name, grade, county, program and award amount.</li>
         <li>Receipts: store, date, amount, description, category, status, and any photo or PDF you add.</li>
         <li>Deadlines, expected deposits and therapy sessions.</li>
+        <li>Your reminder setting. If you turn reminders on, they are scheduled by the phone itself and never go through a server.</li>
       </ul>
       <p>We never ask for birth dates, Social Security numbers, diagnoses or bank details.</p>
       <h2>What we don't do</h2>

@@ -63,6 +63,7 @@
 
 <script setup lang="ts">
 import { db } from '~/lib/db'
+import { liveQuery } from 'dexie'
 
 const baseURL = useRuntimeConfig().app.baseURL
 
@@ -74,9 +75,21 @@ const { message: toast } = useToast()
 
 // Some browsers (private mode, embedded viewers) block IndexedDB. Warn instead of failing silently.
 const storageError = ref(false)
+const reminders = useReminders()
+let reminderSub: { unsubscribe: () => void } | null = null
 onMounted(async () => {
-  try { await db().open() } catch { storageError.value = true }
+  try { await db().open() } catch { storageError.value = true; return }
+  if (reminders.native) {
+    reminderSub = liveQuery(() => db().deadlines.toArray()).subscribe({ next: () => reminders.sync().catch(console.error) })
+    // Tapping a reminder opens the deadlines screen.
+    const { LocalNotifications } = await import('@capacitor/local-notifications')
+    LocalNotifications.addListener('localNotificationActionPerformed', (e) => {
+      const path = e.notification.extra?.path
+      if (typeof path === 'string' && path.startsWith('/')) navigateTo(path)
+    })
+  }
 })
+onBeforeUnmount(() => reminderSub?.unsubscribe())
 
 const navItems = [
   { to: '/dashboard', label: 'nav.dashboard', icon: '⌂' },

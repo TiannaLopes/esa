@@ -26,4 +26,11 @@
 - [x] Storage-blocked warning
 - [x] Build works at any path; private test link published and checked in the real viewer
 - [x] CI workflow (runs `npm run check`) and manual GitHub Pages workflow
-- [ ] Push to GitHub: waiting for the empty repo `TiannaLopes/esa-copilot` (this session can't create repos)
+- [x] Pushed to GitHub (`TiannaLopes/esa`); CI green
+
+## Session 4 (deadline reminders)
+- [x] Local notifications (iOS/Android) with presets, permission handling, denied-state message, tap → Deadlines
+- [x] Auto-reschedule when deadlines change
+- [x] Calendar (.ics) export for web users
+- [x] Unit tests (planning, ids, iOS limit, .ics format) and an end-to-end calendar download test
+- [ ] Try on a real phone: permission prompt, a reminder arriving, tapping it
