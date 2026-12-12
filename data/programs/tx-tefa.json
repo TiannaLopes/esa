@@ -1,0 +1,48 @@
+{
+  "id": "tx-tefa",
+  "state": "TX",
+  "name": "Texas Education Freedom Accounts (TEFA)",
+  "shortName": "TEFA",
+  "administrators": ["Texas Comptroller of Public Accounts", "Odyssey"],
+  "portal": { "name": "Odyssey", "url": "https://educationfreedom.texas.gov/" },
+  "schoolYear": "2026-27",
+  "lastVerified": "2026-12-12",
+  "disclaimer": "Seed data compiled from public Texas Comptroller and news sources. TEFA is new and rules may change under the current comptroller. Verify everything at educationfreedom.texas.gov.",
+  "spendingModel": "marketplace",
+  "spendingModelNote": "Families spend mostly through approved vendors in the Odyssey marketplace rather than reimbursements. The app should treat Odyssey purchases as 'Paid via marketplace' and still track receipts and budget.",
+  "sources": [
+    { "label": "TEFA official site", "url": "https://educationfreedom.texas.gov/" },
+    { "label": "Comptroller FAQ", "url": "https://comptroller.texas.gov/programs/education/esa/faq.php" },
+    { "label": "Outschool TEFA guide (funding schedule)", "url": "https://outschool.com/esa-guides/texas-education-freedom-account-tefa-guide-for-texas-parents" }
+  ],
+  "awards": [
+    { "type": "private_school", "amountCents": 1047400, "verified": false, "notes": "2026-27 private school award reported as $10,474. Homeschool and disability amounts differ; parents enter their own award." }
+  ],
+  "caps": [],
+  "deposits": {
+    "frequency": "scheduled",
+    "verified": false,
+    "notes": "Sources differ (installments reported for Jul 1, Oct 1, Feb 1 and Apr 1). Default to the comptroller schedule below and let parents edit.",
+    "schedule": [
+      { "month": 7, "day": 1, "cumulativePercent": 25 },
+      { "month": 10, "day": 1, "cumulativePercent": 50 },
+      { "month": 4, "day": 1, "cumulativePercent": 100 }
+    ]
+  },
+  "rules": [
+    { "key": "approved_vendors", "text_en": "Funds can generally only be used with approved vendors and for approved expense types (tuition, tutoring, homeschool materials, other approved education expenses).", "text_es": "Los fondos generalmente solo se usan con proveedores aprobados y para gastos aprobados (matrícula, tutoría, materiales de educación en casa y otros gastos educativos aprobados).", "verified": true, "source": "https://comptroller.texas.gov/programs/education/esa/faq.php" }
+  ],
+  "deadlines": [
+    { "key": "tefa_application_2027", "title_en": "TEFA 2027-28 application closes", "title_es": "Cierre de solicitudes TEFA 2027-28", "fixedDate": "2027-03-04", "verified": true, "source": "https://www.fox4news.com/news/texas-school-voucher-applications-open-tuesday-critics-say-82-users-were-never-public-school" }
+  ],
+  "categories": [
+    { "id": "tuition", "name_en": "Private school tuition & fees", "name_es": "Matrícula y cuotas de escuela privada", "keywords": ["tuition", "registration", "enrollment fee"], "verified": true, "source": "https://comptroller.texas.gov/programs/education/esa/faq.php" },
+    { "id": "tutoring", "name_en": "Tutoring", "name_es": "Tutoría", "keywords": ["tutor", "tutoring"], "verified": true, "source": "https://comptroller.texas.gov/programs/education/esa/faq.php" },
+    { "id": "homeschool_materials", "name_en": "Homeschool curriculum & materials", "name_es": "Currículo y materiales de educación en casa", "keywords": ["curriculum", "workbook", "textbook", "homeschool"], "verified": true, "source": "https://comptroller.texas.gov/programs/education/esa/faq.php" },
+    { "id": "online_programs", "name_en": "Online educational programs", "name_es": "Programas educativos en línea", "keywords": ["outschool", "online class", "subscription"], "verified": false },
+    { "id": "therapies", "name_en": "Educational therapies", "name_es": "Terapias educativas", "keywords": ["therapy", "speech", "occupational"], "verified": false },
+    { "id": "transportation", "name_en": "Transportation", "name_es": "Transporte", "keywords": ["transportation", "bus"], "verified": false },
+    { "id": "testing_fees", "name_en": "Testing & assessment fees", "name_es": "Pruebas y evaluaciones", "keywords": ["test", "assessment", "exam fee"], "verified": false },
+    { "id": "technology", "name_en": "Technology (where allowed)", "name_es": "Tecnología (si está permitido)", "keywords": ["laptop", "tablet", "computer"], "verified": false }
+  ]
+}

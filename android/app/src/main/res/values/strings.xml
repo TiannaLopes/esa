@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ESA Copilot</string>
+    <string name="title_activity_main">ESA Copilot</string>
+    <string name="package_name">com.tiannalopes.esacopilot</string>
+    <string name="custom_url_scheme">com.tiannalopes.esacopilot</string>
+</resources>

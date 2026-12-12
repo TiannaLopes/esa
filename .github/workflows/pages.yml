@@ -1,0 +1,23 @@
+# Manual only: publishes the web version to GitHub Pages.
+# Pages on a private repo needs a paid GitHub plan; on Free the repo must be public. See README "Deploying".
+name: Deploy web version to GitHub Pages
+on: workflow_dispatch
+permissions: { contents: read, pages: write, id-token: write }
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx nuxt generate
+        env:
+          NUXT_APP_BASE_URL: /${{ github.event.repository.name }}/
+          HASH_ROUTER: "1"
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: .output/public }
+      - id: d
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,41 @@
+{
+  "name": "esa-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt generate",
+    "preview": "npx serve .output/public -l 4173",
+    "typecheck": "nuxt typecheck",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "postinstall": "nuxt prepare",
+    "check": "nuxt typecheck && vitest run && nuxt generate && playwright test",
+    "cap:sync": "nuxt generate && cap sync",
+    "ios": "nuxt generate && cap sync ios && cap open ios",
+    "android": "nuxt generate && cap sync android && cap open android",
+    "build:hosted": "sh scripts/build-hosted.sh"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/share": "^9.0.2",
+    "@nuxtjs/i18n": "^9.5.6",
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "dexie": "^4.4.7",
+    "nuxt": "^3.21.11",
+    "vue": "^3.5.47",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@capacitor/cli": "^8.7.1",
+    "@playwright/test": "^1.66.0",
+    "typescript": "^6.0.3",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1"
+  }
+}

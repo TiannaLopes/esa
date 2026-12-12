@@ -1,0 +1,14 @@
+node_modules
+.nuxt
+.output
+.data
+dist
+.env
+.env.*
+!.env.example
+test-results
+playwright-report
+ios/App/App/public
+android/app/src/main/assets/public
+*.log
+.DS_Store

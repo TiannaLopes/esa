@@ -1,0 +1,46 @@
+{
+  "id": "fl-pep",
+  "state": "FL",
+  "name": "Personalized Education Program (FTC-PEP)",
+  "shortName": "PEP",
+  "administrators": ["Step Up For Students", "AAA Scholarship Foundation"],
+  "portal": { "name": "EMA (Education Market Assistant)", "url": "https://www.stepupforstudents.org/" },
+  "schoolYear": "2026-27",
+  "lastVerified": "2026-12-12",
+  "disclaimer": "Seed data compiled from public Step Up For Students pages. Verify every rule against the current PEP Family Handbook and Purchasing Guide before relying on it.",
+  "sources": [
+    { "label": "PEP Family Handbook", "url": "https://www.stepupforstudents.org/?p=67751" },
+    { "label": "PEP Reimbursement", "url": "https://www.stepupforstudents.org/scholarships/personalized-education-program/reimbursement/" },
+    { "label": "PEP Resources / categories", "url": "https://www.stepupforstudents.org/resources/pep/" },
+    { "label": "2026-27 award amounts by district", "url": "https://irp.cdn-website.com/fa51b2c9/files/uploaded/FTC-FES-EO-PEP-Award-Amounts.pdf" }
+  ],
+  "caps": [
+    { "key": "account_balance_cap", "amountCents": 2400000, "description_en": "Florida law prohibits additional deposits if the scholarship account balance exceeds $24,000.", "description_es": "La ley de Florida prohíbe nuevos depósitos si el saldo de la cuenta supera $24,000.", "verified": true, "source": "https://go.stepupforstudents.org/hubfs/HANDBOOKS/PEP-Family-Handbook-Changes.pdf" }
+  ],
+  "deposits": { "frequency": "quarterly", "verified": true, "notes": "Step Up funds PEP students on a quarterly schedule. Exact dates vary; let parents edit expected dates.", "defaultMonths": [9, 11, 2, 4] },
+  "rules": [
+    { "key": "appeal_once", "text_en": "A denied reimbursement can be appealed once through EMA.", "text_es": "Un reembolso negado se puede apelar una sola vez en EMA.", "verified": true, "source": "https://www.stepupforstudents.org/scholarships/personalized-education-program/reimbursement/" },
+    { "key": "online_retailers_reimbursement", "text_en": "Purchases from Amazon and other online retailers require a reimbursement request.", "text_es": "Las compras en Amazon y otras tiendas en línea requieren una solicitud de reembolso.", "verified": true, "source": "https://www.stepupforstudents.org/?p=67173" },
+    { "key": "learning_plan_required", "text_en": "Every PEP student needs a Student Learning Plan each year; funding is only disbursed with a complete plan.", "text_es": "Cada estudiante de PEP necesita un Plan de Aprendizaje cada año; los fondos solo se depositan con un plan completo.", "verified": true, "source": "https://stepupforstudents.org/?p=65756" },
+    { "key": "annual_test", "text_en": "PEP students in grades K-12 take a state-approved norm-referenced test annually and report scores to the scholarship organization.", "text_es": "Los estudiantes de PEP de K-12 toman una prueba normativa aprobada cada año y reportan los resultados.", "verified": true, "source": "https://www.stepupforstudents.org/wp-content/uploads/26.5-PEP.pdf" }
+  ],
+  "deadlines": [
+    { "key": "pep_application", "title_en": "PEP application / renewal deadline", "title_es": "Fecha límite de solicitud / renovación de PEP", "month": 4, "day": 30, "relativeTo": "springOfSchoolYear", "verified": true, "source": "https://www.stepupforstudents.org/?p=67430" },
+    { "key": "pep_test_scores", "title_en": "Submit end-of-year test results (needed for next year's funding)", "title_es": "Enviar resultados de la prueba de fin de año (necesarios para fondos del próximo año)", "month": 5, "day": 31, "relativeTo": "springOfSchoolYear", "verified": true, "source": "https://www.stepupforstudents.org/award/" },
+    { "key": "pep_learning_plan", "title_en": "Complete the Student Learning Plan before funding", "title_es": "Completar el Plan de Aprendizaje antes de los fondos", "month": 8, "day": 15, "relativeTo": "fallOfSchoolYear", "verified": false, "notes": "Plan is required before disbursement; exact date not confirmed. Shown as a suggested target." }
+  ],
+  "categories": [
+    { "id": "curriculum", "name_en": "Curriculum & instructional materials", "name_es": "Currículo y materiales de instrucción", "keywords": ["curriculum", "workbook", "textbook", "math", "reading", "phonics", "science kit", "lesson", "abeka", "saxon", "singapore math", "teacher guide"], "verified": false },
+    { "id": "school_supplies", "name_en": "School supplies", "name_es": "Útiles escolares", "keywords": ["notebook", "pencil", "crayon", "paper", "binder", "markers", "glue", "scissors", "backpack"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "sensory_materials", "name_en": "Sensory materials", "name_es": "Materiales sensoriales", "keywords": ["sensory", "fidget", "weighted", "putty"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "elective_courses", "name_en": "Elective courses", "name_es": "Cursos electivos", "keywords": ["art class", "coding class", "language class", "outschool", "elective", "course"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "musical_instruments", "name_en": "Musical instruments", "name_es": "Instrumentos musicales", "keywords": ["guitar", "piano", "keyboard", "violin", "ukulele", "instrument", "drum"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "internet_wifi", "name_en": "Internet & Wi-Fi", "name_es": "Internet y Wi-Fi", "keywords": ["internet", "wifi", "wi-fi", "comcast", "xfinity", "att", "spectrum", "broadband"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "physical_education", "name_en": "Physical education", "name_es": "Educación física", "keywords": ["pe class", "physical education", "swim lesson", "gymnastics", "martial arts", "soccer class", "fitness class"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "tutoring", "name_en": "Tutoring", "name_es": "Tutoría", "keywords": ["tutor", "tutoring", "kumon", "mathnasium"], "verified": false },
+    { "id": "online_programs", "name_en": "Online educational programs", "name_es": "Programas educativos en línea", "keywords": ["subscription", "ixl", "khan", "abcmouse", "online program", "time4learning"], "verified": false },
+    { "id": "computer_hardware", "name_en": "Computer hardware & devices", "name_es": "Computadoras y dispositivos", "keywords": ["laptop", "chromebook", "ipad", "tablet", "computer", "printer", "monitor"], "verified": false },
+    { "id": "testing_fees", "name_en": "Testing & assessment fees", "name_es": "Pruebas y evaluaciones", "keywords": ["test fee", "assessment", "iowa test", "stanford", "map test", "evaluation"], "verified": false },
+    { "id": "part_time_tuition", "name_en": "Part-time tuition & fees (eligible schools)", "name_es": "Matrícula parcial (escuelas elegibles)", "keywords": ["tuition", "registration fee", "co-op", "hybrid school"], "verified": false }
+  ]
+}

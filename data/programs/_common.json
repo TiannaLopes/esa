@@ -1,0 +1,5 @@
+{
+  "lastVerified": "2026-12-12",
+  "notes": "Purchases that are almost never allowed under any ESA program. Used only to show a 'likely not eligible' hint; the parent can always override. Verify against each program's purchasing guide.",
+  "commonlyNotEligibleKeywords": ["grocery", "groceries", "restaurant", "fast food", "gasoline", "fuel", "gas station", "alcohol", "beer", "wine", "liquor", "tobacco", "cigarette", "vape", "lottery", "casino"]
+}

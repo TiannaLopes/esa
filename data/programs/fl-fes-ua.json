@@ -1,0 +1,45 @@
+{
+  "id": "fl-fes-ua",
+  "state": "FL",
+  "name": "Family Empowerment Scholarship for Students with Unique Abilities (FES-UA)",
+  "shortName": "FES-UA",
+  "administrators": ["Step Up For Students", "AAA Scholarship Foundation"],
+  "portal": { "name": "EMA (Education Market Assistant)", "url": "https://www.stepupforstudents.org/" },
+  "schoolYear": "2026-27",
+  "lastVerified": "2026-12-12",
+  "disclaimer": "Seed data compiled from public Step Up For Students pages. Verify every rule against the current FES-UA Family Handbook and Purchasing Guide before relying on it.",
+  "features": { "therapyLog": true },
+  "sources": [
+    { "label": "FES-UA Family Handbook 2026-27", "url": "https://www.stepupforstudents.org/?p=67772" },
+    { "label": "FES-UA Reimbursement", "url": "https://www.stepupforstudents.org/scholarships/unique-abilities/reimbursement/" },
+    { "label": "Resources / categories", "url": "https://www.stepupforstudents.org/resources/pep/" },
+    { "label": "2026-27 FES-UA amounts (district, grade, matrix)", "url": "https://support.withodyssey.com/hc/en-us/article_attachments/53651766403355" }
+  ],
+  "caps": [
+    { "key": "account_balance_cap", "amountCents": 2400000, "description_en": "Check the handbook: Florida caps deposits when the account balance exceeds a set amount ($24,000 for PEP in 2026-27).", "description_es": "Revise el manual: Florida limita los depósitos cuando el saldo supera cierto monto ($24,000 para PEP en 2026-27).", "verified": false }
+  ],
+  "deposits": { "frequency": "quarterly", "verified": false, "notes": "Assumed quarterly like PEP; let parents edit.", "defaultMonths": [9, 11, 2, 4] },
+  "rules": [
+    { "key": "advance_services", "text_en": "Reimbursement requests for services can be submitted up to four months in advance.", "text_es": "Se pueden enviar solicitudes de reembolso por servicios con hasta cuatro meses de anticipación.", "verified": true, "source": "https://www.stepupforstudents.org/scholarships/unique-abilities/reimbursement/" },
+    { "key": "appeal_once", "text_en": "A denied reimbursement can be appealed once through EMA.", "text_es": "Un reembolso negado se puede apelar una sola vez en EMA.", "verified": false, "notes": "Confirmed for PEP; assumed same for FES-UA." },
+    { "key": "college_savings", "text_en": "FES-UA families may direct funds to an approved Florida college savings program (Florida Prepaid). The Prepaid 529 reimbursement option ended June 30, 2026.", "text_es": "Las familias de FES-UA pueden dirigir fondos a un programa de ahorro universitario aprobado. La opción de reembolso del Prepaid 529 terminó el 30 de junio de 2026.", "verified": true, "source": "https://www.stepupforstudents.org/faq/" },
+    { "key": "preschool_tuition", "text_en": "FES-UA funds may cover preschool tuition and fees at an eligible private school.", "text_es": "Los fondos de FES-UA pueden cubrir matrícula de preescolar en una escuela privada elegible.", "verified": true, "source": "https://www.stepupforstudents.org/faq-help-center" }
+  ],
+  "deadlines": [
+    { "key": "fesua_renewal", "title_en": "FES-UA renewal application (check current dates)", "title_es": "Renovación de FES-UA (verifique fechas actuales)", "month": 4, "day": 30, "relativeTo": "springOfSchoolYear", "verified": false, "notes": "Renewal priority window varies; shown as a reminder to check." }
+  ],
+  "categories": [
+    { "id": "therapy_services", "name_en": "Therapy services", "name_es": "Servicios de terapia", "keywords": ["therapy", "speech", "occupational", "ot ", "pt ", "physical therapy", "aba", "behavior", "slp"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "assistive_technology", "name_en": "Assistive technology devices", "name_es": "Dispositivos de tecnología asistiva", "keywords": ["assistive", "aac", "communication device", "hearing", "switch", "adaptive"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "digital_materials", "name_en": "Digital materials", "name_es": "Materiales digitales", "keywords": ["app", "software", "digital", "ebook", "license"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "sensory_materials", "name_en": "Sensory materials", "name_es": "Materiales sensoriales", "keywords": ["sensory", "fidget", "weighted", "putty", "swing"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "school_supplies", "name_en": "School supplies", "name_es": "Útiles escolares", "keywords": ["notebook", "pencil", "crayon", "paper", "binder", "markers"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "elective_courses", "name_en": "Elective courses", "name_es": "Cursos electivos", "keywords": ["class", "course", "elective", "outschool"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "musical_instruments", "name_en": "Musical instruments", "name_es": "Instrumentos musicales", "keywords": ["guitar", "piano", "keyboard", "violin", "instrument"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "internet_wifi", "name_en": "Internet & Wi-Fi", "name_es": "Internet y Wi-Fi", "keywords": ["internet", "wifi", "wi-fi", "broadband"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "physical_education", "name_en": "Physical education", "name_es": "Educación física", "keywords": ["swim", "gymnastics", "martial arts", "pe class", "adaptive sports"], "verified": true, "source": "https://www.stepupforstudents.org/resources/pep/" },
+    { "id": "tutoring", "name_en": "Tutoring", "name_es": "Tutoría", "keywords": ["tutor", "tutoring"], "verified": false },
+    { "id": "curriculum", "name_en": "Curriculum & instructional materials", "name_es": "Currículo y materiales de instrucción", "keywords": ["curriculum", "workbook", "textbook"], "verified": false },
+    { "id": "tuition", "name_en": "Private school / preschool tuition & fees", "name_es": "Matrícula de escuela privada / preescolar", "keywords": ["tuition", "registration", "preschool"], "verified": false }
+  ]
+}
